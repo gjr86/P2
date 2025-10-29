@@ -1,0 +1,1 @@
+Multiple directories are hard to manage in the terminal! I can't believe that people use this exclusively!

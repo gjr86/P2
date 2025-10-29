@@ -13,20 +13,29 @@ debug:
 
 # testing
 
-test1:
+test1: #standard text file in project directory
 	./spell dict.txt test1.txt
 
-test2:
+test2: #correct spelling in text file
 	./spell dict.txt test2.txt
 
-test3:
+test3: #multiple text files
 	./spell dict.txt test3.txt test2.txt test1.txt
 
-test4:
-	./spell dict.txt
-
-test5:
+test4: #scan directory testDir
 	./spell dict.txt testDir
 
-test6: 
+test5: #scan multiple directories
+	./spell dict.txt testDir newDir
+
+test6: #test file of edge cases
+	./spell dict.txt test6.txt
+
+test7: 
+	./spell dict.txt .testSkip newDir test1.txt
+
+testS: #scan directory testDir with suffix .bar
 	./spell -s .bar dict.txt testDir
+
+testIN: #stdin input (use Ctrl+Z on Windows or Ctrl+D on LInux or Mac to end input)
+	./spell dict.txt
